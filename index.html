@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<!-- Google tag (gtag.js) · 방문자 통계 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6SFDD7QLC7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6SFDD7QLC7');
+</script>
+<script>
+/* 가벼운 클릭 이벤트 추적: gtag가 없으면 조용히 넘어간다. */
+(function(){
+  function track(name, params){
+    try { if (typeof gtag === 'function') gtag('event', name, params || {}); } catch (e) {}
+  }
+  window.cmTrack = track;
+  var TOOLS = ['shift-pay-calculator','shift-calendar-generator','rent-tax-refund-calculator','jeonse-wolse-calculator','qr-card-generator'];
+  document.addEventListener('click', function(ev){
+    var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var label = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 60);
+    if (href.indexOf('ctee.kr') !== -1) { track('store_click', {store: 'ctee', link_url: href, link_text: label}); return; }
+    if (href.indexOf('kmong.com') !== -1) { track('store_click', {store: 'kmong', link_url: href, link_text: label}); return; }
+    for (var i = 0; i < TOOLS.length; i++) {
+      if (href.indexOf(TOOLS[i]) !== -1) { track('tool_switch', {to_tool: TOOLS[i]}); return; }
+    }
+  }, true);
+})();
+</script>
+<title>치킨무야 무료 웹툴 · 급여·근무표·세금·전월세·QR 계산기 5종</title>
+<meta name="description" content="주휴·연장·야간수당 계산기, 교대근무 캘린더, 월세·연말정산 환급 계산기, 전세·월세 전환율 계산기, QR·와이파이 카드 생성기까지. 회원가입·설치 없이 브라우저에서 바로 쓰는 무료 도구 5종." />
+<meta name="author" content="치킨무야" />
+<meta name="theme-color" content="#3182f6" />
+<link rel="canonical" href="https://chickenmuya.github.io/" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://chickenmuya.github.io/" />
+<meta property="og:site_name" content="치킨무야 무료 웹툴" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:title" content="치킨무야 무료 웹툴 · 계산기·생성기 5종" />
+<meta property="og:description" content="급여·근무표·세금·전월세·QR. 회원가입과 설치 없이 브라우저에서 바로 쓰는 무료 도구 모음." />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="치킨무야 무료 웹툴 · 계산기·생성기 5종" />
+<meta name="twitter:description" content="급여·근무표·세금·전월세·QR. 회원가입과 설치 없이 브라우저에서 바로 쓰는 무료 도구 모음." />
+<!-- 소유확인 메타태그 자리 (구글 서치콘솔 / 네이버 서치어드바이저) -->
+<style>
+  :root{
+    --bg:#f2f4f6; --card:#ffffff; --ink:#191f28; --ink2:#333d4b; --sub:#6b7684; --sub2:#8b95a1;
+    --line:#e5e8eb; --line2:#f2f4f6; --blue:#3182f6; --blue2:#1b64da; --weak:#e8f3ff;
+    --r:20px; --shadow:0 1px 2px rgba(0,0,0,.04), 0 8px 24px rgba(25,31,40,.06);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.5;
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans KR",sans-serif;
+    -webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .cmtop{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .cmtop-in{max-width:1120px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:12px;justify-content:space-between}
+  .cmtop-brand{display:flex;align-items:center;gap:7px;font-weight:800;font-size:14px;letter-spacing:-.02em;white-space:nowrap;color:var(--ink);text-decoration:none}
+  .cmtop-brand i{width:9px;height:9px;border-radius:50%;background:var(--blue);display:inline-block}
+  .cmtop-brand span{font-weight:600;color:var(--sub2);font-size:12.5px}
+  .cmtop-nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+  .cmtop-nav::-webkit-scrollbar{display:none}
+  .cmtop-nav a{white-space:nowrap;font-size:12.5px;color:var(--sub);text-decoration:none;padding:6px 10px;border-radius:999px;background:var(--line2)}
+  .cmtop-nav a:hover{background:var(--weak);color:var(--blue2)}
+
+  .wrap{max-width:1120px;margin:0 auto;padding:0 18px 60px}
+  .hero{background:radial-gradient(130% 130% at 12% 0%, #dbeaff 0%, #eaf2fb 46%, #f2f4f6 100%);margin:0 -18px 26px;padding:44px 18px 38px}
+  .hero-inner{max-width:1120px;margin:0 auto}
+  .badge{display:inline-flex;align-items:center;gap:6px;background:#fff;color:var(--blue2);font-size:12px;font-weight:800;padding:6px 11px;border-radius:999px;border:1px solid #d7e7fb}
+  .badge i{width:7px;height:7px;border-radius:50%;background:var(--blue);display:inline-block}
+  h1{font-size:31px;line-height:1.28;letter-spacing:-.045em;font-weight:900;margin:14px 0 10px}
+  h1 em{font-style:normal;color:var(--blue2)}
+  .lede{font-size:14.5px;color:var(--ink2);line-height:1.65;margin:0;max-width:640px}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+  .hero-stats span{font-size:11.5px;font-weight:700;color:var(--blue2);background:#fff;border:1px solid #d7e7fb;border-radius:999px;padding:6px 10px}
+
+  .sec-head{display:flex;align-items:baseline;gap:10px;margin:0 0 12px}
+  .sec-head h2{font-size:17px;font-weight:900;letter-spacing:-.03em;margin:0}
+  .sec-head p{margin:0;font-size:11.5px;color:var(--sub2)}
+
+  .tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:12px;margin-bottom:26px}
+  .tool{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 18px 17px;text-decoration:none;box-shadow:var(--shadow);transition:.15s}
+  .tool:hover{transform:translateY(-2px);border-color:#bcd7fd}
+  .tool .no{font-size:11px;font-weight:800;color:var(--blue2);background:var(--weak);border-radius:999px;padding:4px 9px;display:inline-block}
+  .tool h3{font-size:16px;font-weight:900;letter-spacing:-.03em;margin:11px 0 6px;line-height:1.35}
+  .tool p{margin:0 0 12px;font-size:12.5px;color:var(--sub);line-height:1.6}
+  .tool ul{margin:0 0 14px;padding-left:15px;font-size:11.5px;color:var(--sub2);line-height:1.7}
+  .tool .go{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:800;color:var(--blue2)}
+
+  .info{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 18px;margin-bottom:14px}
+  .info h2{font-size:14.5px;font-weight:900;letter-spacing:-.02em;margin:0 0 10px}
+  .info p{margin:0 0 8px;font-size:12px;color:var(--sub);line-height:1.75}
+  .info b{color:var(--ink2)}
+  .info ul{margin:0;padding-left:17px;font-size:12px;color:var(--sub);line-height:1.8}
+
+  .cta{background:#20242b;color:#fff;border-radius:var(--r);padding:22px 18px;margin-bottom:14px}
+  .cta .eyebrow{display:inline-block;font-size:10.5px;font-weight:800;color:#9dc0f6;background:rgba(49,130,246,.16);border:1px solid rgba(120,170,240,.28);padding:5px 9px;border-radius:999px}
+  .cta h3{font-size:16px;line-height:1.45;font-weight:800;margin:11px 0 14px;letter-spacing:-.03em}
+  .cta h3 em{font-style:normal;color:#8fbcff}
+  .cta .btn{display:block;text-align:center;text-decoration:none;font-weight:800;font-size:13px;border-radius:12px;padding:12px 14px;margin-top:8px}
+  .cta .btn.primary{background:var(--blue);color:#fff}
+  .cta .btn.ghost{background:rgba(255,255,255,.09);color:#fff;border:1px solid rgba(255,255,255,.2)}
+  .cta .link{display:inline-block;margin-top:12px;color:#a9c4f0;font-size:12px;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(169,196,240,.35);padding-bottom:1px}
+  .cta-foot{margin:12px 0 0;font-size:10.5px;color:#8d97a8;line-height:1.6}
+
+  .sign{display:flex;justify-content:space-between;gap:10px;font-size:10.5px;color:var(--sub2);padding:12px 2px 0}
+  footer{text-align:center;font-size:11.5px;color:var(--sub2);padding:26px 18px 40px}
+  @media (min-width:720px){
+    h1{font-size:38px}
+    .hero{padding:56px 18px 46px}
+    .cta{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:0 28px;align-items:center;padding:26px 28px}
+    .cta .eyebrow{grid-column:1;justify-self:start}
+    .cta h3{grid-column:1;margin:10px 0 4px;font-size:18.5px}
+    .cta-actions{grid-column:2;grid-row:1 / span 2}
+    .cta .link,.cta-foot{grid-column:1 / -1;margin-top:8px;justify-self:start}
+  }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":"치킨무야 무료 웹툴","inLanguage":"ko","url":"https://chickenmuya.github.io/","description":"급여·근무표·세금·전월세·QR을 다루는 무료 계산기·생성기 5종 모음","isPartOf":{"@type":"WebSite","name":"치킨무야 무료 웹툴","url":"https://chickenmuya.github.io/"},"mainEntity":{"@type":"ItemList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"교대·알바 주휴·연장·야간수당 계산기","url":"https://chickenmuya.github.io/shift-pay-calculator/"},
+{"@type":"ListItem","position":2,"name":"교대근무 패턴 캘린더 생성기","url":"https://chickenmuya.github.io/shift-calendar-generator/"},
+{"@type":"ListItem","position":3,"name":"월세·연말정산 환급 계산기","url":"https://chickenmuya.github.io/rent-tax-refund-calculator/"},
+{"@type":"ListItem","position":4,"name":"전세·월세 전환율 계산기","url":"https://chickenmuya.github.io/jeonse-wolse-calculator/"},
+{"@type":"ListItem","position":5,"name":"QR코드·와이파이 카드 생성기","url":"https://chickenmuya.github.io/qr-card-generator/"}]}}
+</script>
+</head>
+<body>
+
+<header class="cmtop">
+  <div class="cmtop-in">
+    <span class="cmtop-brand"><i></i>치킨무야 <span>무료 웹툴</span></span>
+    <nav class="cmtop-nav" aria-label="무료 도구 바로가기">
+      <a href="https://chickenmuya.github.io/shift-pay-calculator/">1호 수당 계산</a>
+      <a href="https://chickenmuya.github.io/shift-calendar-generator/">2호 교대근무표</a>
+      <a href="https://chickenmuya.github.io/rent-tax-refund-calculator/">3호 연말정산</a>
+      <a href="https://chickenmuya.github.io/jeonse-wolse-calculator/">4호 전월세</a>
+      <a href="https://chickenmuya.github.io/qr-card-generator/">5호 QR 카드</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <span class="badge"><i></i>무료 · 회원가입 없음 · 설치 없음</span>
+    <h1>급여·근무표·세금·전월세·QR,<br /><em>브라우저에서 바로</em> 계산합니다.</h1>
+    <p class="lede">교대 근무자와 알바생을 위해 만든 무료 도구 모음입니다. 시급만 넣으면 세후 월급이 나오고, 주야비휴 패턴은 달력으로 바뀌고, 월세 공제와 전세·월세 전환율도 법 조문 기준으로 계산합니다. 입력한 값은 서버로 보내지 않습니다.</p>
+    <div class="hero-stats">
+      <span>2026년 최저시급 10,320원 반영</span>
+      <span>5가지 도구</span>
+      <span>광고·회원가입 없이 무료</span>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <div class="sec-head">
+    <h2>무료 도구 5종</h2>
+    <p>필요한 것을 골라 바로 쓰세요</p>
+  </div>
+
+  <div class="tools">
+    <a class="tool" href="https://chickenmuya.github.io/shift-pay-calculator/">
+      <span class="no">1호</span>
+      <h3>주휴·연장·야간수당<br />10초 계산기</h3>
+      <p>시급과 근무 형태만 넣으면 세전 월급부터 예상 세후 실수령액까지 한 번에 나옵니다.</p>
+      <ul>
+        <li>주휴수당·연장·야간·휴일수당 자동 계산</li>
+        <li>2026년 최저시급 10,320원·4대보험 9.72%</li>
+        <li>5인 미만 사업장 가산 자동 판정</li>
+      </ul>
+      <span class="go">계산하러 가기 →</span>
+    </a>
+
+    <a class="tool" href="https://chickenmuya.github.io/shift-calendar-generator/">
+      <span class="no">2호</span>
+      <h3>교대근무 패턴<br />캘린더 생성기</h3>
+      <p>주야비휴·2교대·3교대 패턴을 정하면 이번 달 근무표가 달력으로 바로 나옵니다.</p>
+      <ul>
+        <li>6가지 교대 패턴 + 직접 입력</li>
+        <li>아이폰·구글 캘린더(.ics)로 내보내기</li>
+        <li>카톡 공유용 달력 이미지(PNG) 저장</li>
+      </ul>
+      <span class="go">근무표 만들기 →</span>
+    </a>
+
+    <a class="tool" href="https://chickenmuya.github.io/rent-tax-refund-calculator/">
+      <span class="no">3호</span>
+      <h3>월세·연말정산<br />환급 계산기</h3>
+      <p>총급여와 월세액으로 월세 세액공제·중소기업 소득세 감면·카드 공제를 반영한 환급액을 계산합니다.</p>
+      <ul>
+        <li>월세 세액공제 17%·15%, 연 1,000만 원 한도</li>
+        <li>중소기업 취업자 소득세 감면 90%</li>
+        <li>2026년 귀속 기준</li>
+      </ul>
+      <span class="go">환급액 계산하기 →</span>
+    </a>
+
+    <a class="tool" href="https://chickenmuya.github.io/jeonse-wolse-calculator/">
+      <span class="no">4호</span>
+      <h3>전세·월세<br />전환율 계산기</h3>
+      <p>보증금을 월세로 바꿀 때 법정 전환율을 넘는지, 전세대출 이자와 월세 중 어느 쪽이 싼지 비교합니다.</p>
+      <ul>
+        <li>법정 전환율 연 5.25%(기준금리 3.25%+2%)</li>
+        <li>계약갱신 5% 상한 환산</li>
+        <li>전세대출 이자 vs 월세 총주거비</li>
+      </ul>
+      <span class="go">전환율 확인하기 →</span>
+    </a>
+
+    <a class="tool" href="https://chickenmuya.github.io/qr-card-generator/">
+      <span class="no">5호</span>
+      <h3>QR코드·와이파이<br />카드 생성기</h3>
+      <p>매장 손님에게 와이파이 비밀번호를 부르지 않아도 되게, QR 카드 이미지를 만들어 인쇄합니다.</p>
+      <ul>
+        <li>와이파이(WIFI:)·링크·명함(vCard) QR</li>
+        <li>2700×3375 PNG 카드 저장, SVG 지원</li>
+        <li>외부 라이브러리 없이 오프라인 동작</li>
+      </ul>
+      <span class="go">QR 카드 만들기 →</span>
+    </a>
+  </div>
+
+  <section class="info" aria-labelledby="h-privacy">
+    <h2 id="h-privacy">이렇게 운영합니다</h2>
+    <p><b>입력한 값은 서버로 보내지 않습니다.</b> 모든 계산과 생성은 사용자의 브라우저 안에서 끝나고, 최근 입력값 일부만 브라우저 저장소에 남습니다. 서버로 나가는 것은 방문자 수 확인용 구글 애널리틱스(페이지 경로·클릭 이벤트)뿐이고, 입력한 금액·이름·전화번호는 전송하지 않습니다.</p>
+    <ul>
+      <li>회원가입 없이 모든 도구를 그대로 쓸 수 있고, 결과에 워터마크나 사용 제한이 없습니다.</li>
+      <li>계산 기준은 각 페이지 하단에 근거 법령·고시와 기준일을 적어 두었습니다. 결과는 참고용 간이 계산입니다.</li>
+      <li>오류 제보나 개선 요청은 크몽 프로필 메시지로 받습니다.</li>
+    </ul>
+  </section>
+
+  <section class="cta" aria-labelledby="h-cta">
+    <span class="eyebrow">매달 반복되는 정산</span>
+    <h3 id="h-cta">근무표에 기록만 하면 <em>급여·수당이 자동 정산</em>되는 엑셀 시트도 있습니다</h3>
+    <div class="cta-actions">
+      <a class="btn primary" href="https://ctee.kr/item/store/121732" target="_blank" rel="noopener noreferrer">크티에서 주휴·연장수당 시트 받기 (2,900원)</a>
+      <a class="btn ghost" href="https://kmong.com/@치킨무야" target="_blank" rel="noopener noreferrer">크몽에서 교대근무·급여 시트 보기</a>
+    </div>
+    <a class="link" href="https://ctee.kr/place/chickenmu" target="_blank" rel="noopener noreferrer">치킨무야 크티 상점 전체 보기 →</a>
+    <p class="cta-foot">위 5개 웹툴은 계속 무료입니다. 시트는 웹툴과 같은 계산식을 엑셀·구글시트로 옮겨 둔 유료 템플릿입니다.</p>
+  </section>
+
+  <div class="sign"><span>만든 사람 · 치킨무야</span><span>설치 없이 무료로 씁니다</span></div>
+</main>
+
+<footer>© 2026 치킨무야 · 이 사이트의 무료 도구 5종은 회원가입 없이 사용할 수 있습니다.</footer>
+
+<noscript><p style="padding:20px;text-align:center">이 사이트의 도구는 자바스크립트로 계산합니다. 브라우저에서 자바스크립트를 켜 주세요.</p></noscript>
+
+</body>
+</html>
