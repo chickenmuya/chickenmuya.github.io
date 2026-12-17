@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chickenmuya.github.io/card-tax-deduction-calculator/sitemap.xml
