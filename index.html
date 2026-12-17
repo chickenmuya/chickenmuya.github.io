@@ -18,7 +18,7 @@
     try { if (typeof gtag === 'function') gtag('event', name, params || {}); } catch (e) {}
   }
   window.cmTrack = track;
-  var TOOLS = ['shift-pay-calculator','shift-calendar-generator','rent-tax-refund-calculator','jeonse-wolse-calculator','qr-card-generator','salary-severance-calculator'];
+  var TOOLS = ['shift-pay-calculator','shift-calendar-generator','rent-tax-refund-calculator','jeonse-wolse-calculator','qr-card-generator','salary-severance-calculator','youth-housing-checker'];
   document.addEventListener('click', function(ev){
     var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
     if (!a) return;
@@ -32,8 +32,8 @@
   }, true);
 })();
 </script>
-<title>치킨무야 무료 웹툴 · 급여·근무표·세금·전월세·QR·연봉 실수령액 계산기 6종</title>
-<meta name="description" content="주휴·연장·야간수당 계산기, 교대근무 캘린더, 월세·연말정산 환급 계산기, 전세·월세 전환율 계산기, QR·와이파이 카드 생성기, 연봉 실수령액·퇴직금·실업급여 계산기까지. 회원가입·설치 없이 브라우저에서 바로 쓰는 무료 도구 6종." />
+<title>치킨무야 무료 웹툴 · 급여·근무표·세금·전월세·QR·연봉 실수령액·청년 주거지원 계산기 7종</title>
+<meta name="description" content="주휴·연장·야간수당 계산기, 교대근무 캘린더, 월세·연말정산 환급 계산기, 전세·월세 전환율 계산기, QR·와이파이 카드 생성기, 연봉 실수령액·퇴직금·실업급여 계산기, 청년월세지원·버팀목 전세대출 자가진단까지. 회원가입·설치 없이 브라우저에서 바로 쓰는 무료 도구 7종." />
 <meta name="author" content="치킨무야" />
 <meta name="theme-color" content="#3182f6" />
 <link rel="canonical" href="https://chickenmuya.github.io/" />
@@ -41,10 +41,10 @@
 <meta property="og:url" content="https://chickenmuya.github.io/" />
 <meta property="og:site_name" content="치킨무야 무료 웹툴" />
 <meta property="og:locale" content="ko_KR" />
-<meta property="og:title" content="치킨무야 무료 웹툴 · 계산기·생성기 6종" />
-<meta property="og:description" content="급여·근무표·세금·전월세·QR·연봉 실수령액. 회원가입과 설치 없이 브라우저에서 바로 쓰는 무료 도구 모음." />
+<meta property="og:title" content="치킨무야 무료 웹툴 · 계산기·생성기 7종" />
+<meta property="og:description" content="급여·근무표·세금·전월세·QR·연봉 실수령액·청년 주거지원. 회원가입과 설치 없이 브라우저에서 바로 쓰는 무료 도구 모음." />
 <meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="치킨무야 무료 웹툴 · 계산기·생성기 6종" />
+<meta name="twitter:title" content="치킨무야 무료 웹툴 · 계산기·생성기 7종" />
 <meta name="twitter:description" content="급여·근무표·세금·전월세·QR·연봉 실수령액. 회원가입과 설치 없이 브라우저에서 바로 쓰는 무료 도구 모음." />
 <!-- 소유확인 메타태그 (네이버 서치어드바이저 / 구글 서치콘솔) -->
 <meta name="naver-site-verification" content="75287276ebf66b00e48cf706e7d29b61a7287a81" />
@@ -123,13 +123,14 @@
   }
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"CollectionPage","name":"치킨무야 무료 웹툴","inLanguage":"ko","url":"https://chickenmuya.github.io/","description":"급여·근무표·세금·전월세·QR·연봉 실수령액을 다루는 무료 계산기·생성기 6종 모음","isPartOf":{"@type":"WebSite","name":"치킨무야 무료 웹툴","url":"https://chickenmuya.github.io/"},"mainEntity":{"@type":"ItemList","itemListElement":[
+{"@context":"https://schema.org","@type":"CollectionPage","name":"치킨무야 무료 웹툴","inLanguage":"ko","url":"https://chickenmuya.github.io/","description":"급여·근무표·세금·전월세·QR·연봉 실수령액·청년 주거지원을 다루는 무료 계산기·생성기 7종 모음","isPartOf":{"@type":"WebSite","name":"치킨무야 무료 웹툴","url":"https://chickenmuya.github.io/"},"mainEntity":{"@type":"ItemList","itemListElement":[
 {"@type":"ListItem","position":1,"name":"교대·알바 주휴·연장·야간수당 계산기","url":"https://chickenmuya.github.io/shift-pay-calculator/"},
 {"@type":"ListItem","position":2,"name":"교대근무 패턴 캘린더 생성기","url":"https://chickenmuya.github.io/shift-calendar-generator/"},
 {"@type":"ListItem","position":3,"name":"월세·연말정산 환급 계산기","url":"https://chickenmuya.github.io/rent-tax-refund-calculator/"},
 {"@type":"ListItem","position":4,"name":"전세·월세 전환율 계산기","url":"https://chickenmuya.github.io/jeonse-wolse-calculator/"},
 {"@type":"ListItem","position":5,"name":"QR코드·와이파이 카드 생성기","url":"https://chickenmuya.github.io/qr-card-generator/"},
-{"@type":"ListItem","position":6,"name":"연봉 실수령액·퇴직금·실업급여 통합 계산기","url":"https://chickenmuya.github.io/salary-severance-calculator/"}]}}
+{"@type":"ListItem","position":6,"name":"연봉 실수령액·퇴직금·실업급여 통합 계산기","url":"https://chickenmuya.github.io/salary-severance-calculator/"},
+{"@type":"ListItem","position":7,"name":"청년월세지원·버팀목 전세대출 자가진단기","url":"https://chickenmuya.github.io/youth-housing-checker/"}]}}
 </script>
 <style id="cm-hub-categories">
   /* 허브 2개 카테고리 개편 레이어 (2026-12-15) — 위 기본 스타일을 덮어쓴다. */
@@ -164,8 +165,7 @@
     .cat .tools-3{grid-template-columns:repeat(3,minmax(0,1fr))}
     .cat .tools-4{grid-template-columns:repeat(2,minmax(0,1fr))}
     .cat .tools-2{grid-template-columns:repeat(2,minmax(0,1fr))}
-  }
-</style>
+  }</style>
 </head>
 <body>
 
@@ -179,6 +179,7 @@
       <a href="https://chickenmuya.github.io/jeonse-wolse-calculator/">전월세</a>
       <a href="https://chickenmuya.github.io/qr-card-generator/">QR 카드</a>
       <a href="https://chickenmuya.github.io/salary-severance-calculator/">실수령액</a>
+      <a href="https://chickenmuya.github.io/youth-housing-checker/">청년주거</a>
     </nav>
   </div>
 </header>
@@ -187,12 +188,12 @@
   <div class="hero-inner">
     <span class="badge"><i></i>치킨무야 유틸리티 스튜디오</span>
     <h1>직장과 집, 두 갈래 계산을<br /><em>브라우저에서 바로</em>.</h1>
-    <p class="lede">교대 근무자의 급여·수당과 근무표, 월세·연말정산 환급, 전세·월세 전환율, 매장 손님용 QR 카드, 연봉 실수령액·퇴직금·실업급여까지. 회원가입과 설치 없이 쓰는 무료 도구 6종입니다. 입력한 값은 서버로 보내지 않습니다.</p>
+    <p class="lede">교대 근무자의 급여·수당과 근무표, 월세·연말정산 환급, 전세·월세 전환율, 매장 손님용 QR 카드, 연봉 실수령액·퇴직금·실업급여, 청년월세지원·버팀목 전세대출 자가진단까지. 회원가입과 설치 없이 쓰는 무료 도구 7종입니다. 입력한 값은 서버로 보내지 않습니다.</p>
     <div class="hero-stats">
       <a href="#cat-work">💼 직장 · 교대근무 · 연말정산 4종</a>
-      <a href="#cat-living">🏠 주거 · 생활 유틸리티 2종</a>
+      <a href="#cat-living">🏠 주거 · 생활 유틸리티 3종</a>
     </div>
-    <p class="hero-note">2026년 최저시급 10,320원 반영 · 광고·회원가입 없이 무료</p>
+    <p class="hero-note">2026년 최저시급 10,320원 · 2026년 기준중위소득 반영 · 광고·회원가입 없이 무료</p>
   </div>
 </section>
 
@@ -264,12 +265,12 @@
       <span class="cat-icon" aria-hidden="true">🏠</span>
       <div class="cat-text">
         <h2 id="h-cat-living">주거 · 생활 유틸리티</h2>
-        <p>전월세 전환율과 매장·생활용 QR 카드 — 집과 가게에서 바로 쓰는 도구</p>
+        <p>전월세 전환율, 청년 주거지원 자가진단, 매장·생활용 QR 카드 — 집과 가게에서 바로 쓰는 도구</p>
       </div>
-      <span class="cat-count">2종</span>
+      <span class="cat-count">3종</span>
     </div>
 
-    <div class="tools tools-2">
+    <div class="tools tools-3">
       <a class="tool" href="https://chickenmuya.github.io/jeonse-wolse-calculator/">
         <span class="tool-top"><span class="no">전월세</span><span class="idx">04</span></span>
         <h3>전세·월세 전환율 계산기</h3>
@@ -293,6 +294,18 @@
         </ul>
         <span class="go">QR 카드 만들기 →</span>
       </a>
+
+      <a class="tool" href="https://chickenmuya.github.io/youth-housing-checker/">
+        <span class="tool-top"><span class="no">주거지원</span><span class="idx">07</span></span>
+        <h3>청년월세지원·버팀목 전세대출 자가진단기</h3>
+        <p>출생연도와 소득, 보증금·월세만 넣으면 청년월세지원 적격 여부와 버팀목 전세대출 예상 한도·금리가 나옵니다.</p>
+        <ul>
+          <li>2026년 기준중위소득 60%·100% 금액표 반영</li>
+          <li>청년월세 월 20만 원 × 24개월 적격 판정</li>
+          <li>청년전용·신혼·일반 버팀목 3종 한도·금리 비교</li>
+        </ul>
+        <span class="go">내 조건 진단하기 →</span>
+      </a>
     </div>
   </section>
 
@@ -304,7 +317,7 @@
       <a class="btn ghost" href="https://kmong.com/@치킨무야" target="_blank" rel="noopener noreferrer">크몽에서 교대근무·급여 시트 보기</a>
     </div>
     <a class="link" href="https://ctee.kr/place/chickenmu" target="_blank" rel="noopener noreferrer">치킨무야 크티 상점 전체 보기 →</a>
-    <p class="cta-foot">위 5개 웹툴은 계속 무료입니다. 시트는 웹툴과 같은 계산식을 엑셀·구글시트로 옮겨 둔 유료 템플릿입니다.</p>
+    <p class="cta-foot">위 7개 웹툴은 계속 무료입니다. 시트는 웹툴과 같은 계산식을 엑셀·구글시트로 옮겨 둔 유료 템플릿입니다.</p>
   </section>
 
   <section class="info" aria-labelledby="h-privacy">
@@ -320,7 +333,7 @@
   <div class="sign"><span>만든 사람 · 치킨무야</span><span>설치 없이 무료로 씁니다</span></div>
 </main>
 
-<footer>© 2026 치킨무야 · 이 사이트의 무료 도구 6종은 회원가입 없이 사용할 수 있습니다.</footer>
+<footer>© 2026 치킨무야 · 이 사이트의 무료 도구 7종은 회원가입 없이 사용할 수 있습니다.<br /><a href="https://chickenmuya.github.io/about.html" style="color:inherit;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px">사이트 소개</a> · <a href="https://chickenmuya.github.io/privacy.html" style="color:inherit;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px">개인정보처리방침</a></footer>
 
 <noscript><p style="padding:20px;text-align:center">이 사이트의 도구는 자바스크립트로 계산합니다. 브라우저에서 자바스크립트를 켜 주세요.</p></noscript>
 
