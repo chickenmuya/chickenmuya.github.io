@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<!-- Google tag (gtag.js) · 방문자 통계 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6SFDD7QLC7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6SFDD7QLC7');
+</script>
+<script>
+/* 가벼운 클릭 이벤트 추적: gtag가 없으면 조용히 넘어간다. */
+(function(){
+  function track(name, params){
+    try { if (typeof gtag === 'function') gtag('event', name, params || {}); } catch (e) {}
+  }
+  window.cmTrack = track;
+  document.addEventListener('click', function(ev){
+    var t = ev.target;
+    var a = t && t.closest ? t.closest('a[href]') : null;
+    if (a) {
+      var href = a.getAttribute('href') || '';
+      var label = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 60);
+      if (href.indexOf('ctee.kr') !== -1) { track('store_click', {store: 'ctee', link_url: href, link_text: label}); return; }
+      if (href.indexOf('kmong.com') !== -1) { track('store_click', {store: 'kmong', link_url: href, link_text: label}); return; }
+      var cmTools = ['shift-pay-calculator','shift-calendar-generator','rent-tax-refund-calculator','jeonse-wolse-calculator','qr-card-generator','salary-severance-calculator','youth-housing-checker','freelancer-tax-refund-calculator','health-insurance-checker','card-tax-deduction-calculator','car-tax-cost-calculator','cat-snack-2048'];
+      for (var ti = 0; ti < cmTools.length; ti++) { if (href.indexOf(cmTools[ti]) !== -1) { track('tool_switch', {to_tool: cmTools[ti]}); return; } }
+    }
+  }, true);
+})();
+</script>
+<title>고양이 간식 2048 — 무료 두뇌 퍼즐 웹게임 (3×3·4×4·5×5, 설치 없음)</title>
+<meta name="description" content="고양이 간식 2048은 같은 간식을 합쳐 2048까지 키우는 무료 퍼즐 웹게임입니다. 3×3 빠른 판, 4×4 클래식, 5×5 도전 모드와 최고기록 저장, 스와이프·방향키·버튼 조작을 지원하고 회원가입·설치 없이 브라우저에서 바로 즐깁니다." />
+<meta name="author" content="무료 계산기 모음" />
+<meta name="theme-color" content="#3182f6" />
+<link rel="canonical" href="https://chickenmuya.github.io/cat-snack-2048/" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://chickenmuya.github.io/cat-snack-2048/" />
+<meta property="og:image" content="https://chickenmuya.github.io/cat-snack-2048/og-image.png" />
+<meta property="og:image:alt" content="고양이 간식 2048 무료 퍼즐 게임 화면" />
+<meta property="og:site_name" content="무료 계산기 모음" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:title" content="고양이 간식 2048 — 무료 퍼즐 웹게임" />
+<meta property="og:description" content="같은 고양이 간식을 합쳐 2048까지! 3×3·4×4·5×5 모드, 최고기록 저장, 스와이프와 방향키 조작. 설치·회원가입 없이 무료." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://chickenmuya.github.io/cat-snack-2048/og-image.png" />
+<meta name="twitter:title" content="고양이 간식 2048 — 무료 퍼즐 웹게임" />
+<meta name="twitter:description" content="고양이 간식을 합쳐 2048까지 키우는 무료 두뇌 퍼즐. 3가지 모드와 최고기록 저장." />
+<meta name="naver-site-verification" content="75287276ebf66b00e48cf706e7d29b61a7287a81" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"고양이 간식 2048","url":"https://chickenmuya.github.io/cat-snack-2048/","applicationCategory":"GameApplication","operatingSystem":"Web","inLanguage":"ko","description":"같은 고양이 간식 타일을 합쳐 2048까지 키우는 무료 2048 퍼즐 웹게임. 3×3 빠른 판, 4×4 클래식, 5×5 도전 모드와 최고기록 저장, 스와이프·방향키·버튼 조작을 지원한다.","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"publisher":{"@type":"Organization","name":"무료 계산기 모음","url":"https://chickenmuya.github.io/"},"isPartOf":{"@type":"WebSite","name":"무료 계산기 모음","url":"https://chickenmuya.github.io/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"고양이 간식 2048은 어떤 게임인가요?","acceptedAnswer":{"@type":"Answer","text":"같은 숫자(간식) 타일 두 개를 합쳐 점점 큰 간식으로 키우는 2048 퍼즐 게임입니다. 4×4 클래식 모드는 2048 타일을 만들면 달성입니다."}},{"@type":"Question","name":"설치나 회원가입이 필요한가요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 브라우저에서 주소만 열면 바로 플레이할 수 있고, 점수와 최고기록은 기기의 브라우저 저장소(localStorage)에만 남습니다."}},{"@type":"Question","name":"조작 방법은 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"휴대폰에서는 게임판을 손가락으로 밀어(스와이프) 움직이고, PC에서는 방향키·WASD 또는 화면 아래 방향 버튼으로 움직입니다."}}]}
+</script>
+<style>
+  :root{
+    --bg:#f2f4f6; --card:#fff; --ink:#191f28; --ink2:#333d4b; --sub:#6b7684; --sub2:#8b95a1;
+    --line:#e5e8eb; --line2:#f2f4f6; --blue:#3182f6; --blue2:#1b64da; --weak:#e8f3ff;
+    --r:20px; --shadow:0 1px 2px rgba(0,0,0,.04), 0 8px 24px rgba(25,31,40,.06);
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.5;
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans KR",sans-serif;
+    -webkit-font-smoothing:antialiased;word-break:keep-all}
+  a{color:inherit}
+  button{font-family:inherit}
+
+  .cmtop{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .cmtop-in{max-width:1120px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:12px;justify-content:space-between}
+  .cmtop-brand{display:flex;align-items:center;gap:7px;font-weight:800;font-size:14px;letter-spacing:-.02em;white-space:nowrap;color:var(--ink);text-decoration:none}
+  .cmtop-brand i{width:9px;height:9px;border-radius:50%;background:var(--blue);display:inline-block}
+  .cmtop-brand span{font-weight:600;color:var(--sub2);font-size:12.5px}
+  .cmtop-nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+  .cmtop-nav::-webkit-scrollbar{display:none}
+  .cmtop-nav a{white-space:nowrap;font-size:12.5px;color:var(--sub);text-decoration:none;padding:6px 10px;border-radius:999px;background:var(--line2)}
+  .cmtop-nav a:hover{background:var(--weak);color:var(--blue2)}
+
+  .hero{background:radial-gradient(130% 130% at 12% 0%, #dbeaff 0%, #eaf2fb 46%, #f2f4f6 100%);padding:34px 18px 30px}
+  .hero-inner{max-width:1120px;margin:0 auto}
+  .badge{display:inline-flex;align-items:center;gap:6px;background:#fff;color:var(--blue2);font-size:12px;font-weight:800;padding:6px 11px;border-radius:999px;border:1px solid #d7e7fb}
+  .badge i{width:7px;height:7px;border-radius:50%;background:var(--blue);display:inline-block}
+  h1{font-size:28px;line-height:1.25;letter-spacing:-.045em;font-weight:900;margin:12px 0 8px;max-width:780px}
+  h1 em{font-style:normal;color:var(--blue2)}
+  .lede{font-size:14px;color:var(--ink2);line-height:1.65;margin:0;max-width:700px}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+  .hero-stats span{font-size:11.5px;font-weight:700;color:var(--blue2);background:#fff;border:1px solid #d7e7fb;border-radius:999px;padding:6px 10px}
+
+  .wrap{max-width:1120px;margin:0 auto;padding:0 18px 50px}
+  .game-wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:18px;align-items:start}
+  .board-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 14px 14px;box-shadow:var(--shadow);min-width:0}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px 16px;box-shadow:var(--shadow);min-width:0}
+  .card h2{font-size:15px;font-weight:900;letter-spacing:-.03em;margin:0 0 8px}
+  .card p{font-size:12.5px;color:var(--sub);line-height:1.7;margin:0 0 8px}
+  .card ul{margin:0;padding-left:17px;font-size:12.5px;color:var(--sub);line-height:1.75}
+  .card b{color:var(--ink2)}
+
+  .modes{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;background:var(--line2);border-radius:12px;padding:4px;margin-bottom:12px}
+  .modes button{border:0;background:transparent;border-radius:9px;padding:8px 4px;font-size:11.5px;font-weight:800;color:var(--sub);cursor:pointer;letter-spacing:-.02em;line-height:1.3}
+  .modes button b{display:block;font-size:12.5px}
+  .modes button small{display:block;font-size:10px;font-weight:700;color:var(--sub2)}
+  .modes button[aria-selected="true"]{background:#fff;color:var(--blue2);box-shadow:0 1px 3px rgba(25,31,40,.1)}
+  .modes button[aria-selected="true"] small{color:var(--blue2)}
+
+  .scorebar{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:12px}
+  .sb{background:#fafbfc;border:1px solid var(--line);border-radius:11px;padding:8px 8px 7px;min-width:0}
+  .sb span{display:block;font-size:10px;font-weight:800;color:var(--sub2);letter-spacing:-.01em}
+  .sb b{display:block;font-size:15px;font-weight:900;letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin-top:2px}
+  .sb.best b{color:var(--blue2)}
+
+  .board-outer{position:relative;max-width:460px;margin:0 auto}
+  .board{--n:4;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;padding:8px;background:#b7c2d0;border-radius:16px;
+    touch-action:none;-webkit-user-select:none;user-select:none;outline:none}
+  .cell{position:relative;aspect-ratio:1 / 1;background:rgba(255,255,255,.38);border-radius:10px;min-width:0}
+  .tile{position:absolute;inset:0;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    font-weight:900;line-height:1.05;letter-spacing:-.04em;text-align:center;overflow:hidden;font-variant-numeric:tabular-nums}
+  .tile .em{font-size:calc(var(--tpx, 70px) * .34);line-height:1}
+  .tile .num{font-size:calc(var(--tpx, 70px) * .26)}
+  .tile.v1024 .num,.tile.v2048 .num,.tile.v4096 .num{font-size:calc(var(--tpx, 70px) * .2)}
+  .t2{background:#fff7e6;color:#8a5a00}
+  .t4{background:#ffefc7;color:#8a5a00}
+  .t8{background:#ffd58a;color:#7a4a00}
+  .t16{background:#ffbe5c;color:#6b3d00}
+  .t32{background:#ffa53d;color:#fff}
+  .t64{background:#ff8a2b;color:#fff}
+  .t128{background:#ff7043;color:#fff}
+  .t256{background:#f4511e;color:#fff}
+  .t512{background:#e64a19;color:#fff}
+  .t1024{background:#d84315;color:#fff}
+  .t2048{background:#bf360c;color:#fff}
+  .t4096{background:#7b1fa2;color:#fff}
+  .tile.new{animation:pop .16s ease-out}
+  .tile.merged{animation:pop .2s ease-out}
+  @keyframes pop{0%{transform:scale(.8)}70%{transform:scale(1.06)}100%{transform:scale(1)}}
+
+  .overlay{position:absolute;inset:0;border-radius:16px;background:rgba(255,255,255,.86);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px;z-index:5}
+  .overlay .ov-em{font-size:40px;line-height:1}
+  .overlay h3{font-size:20px;font-weight:900;letter-spacing:-.04em;margin:8px 0 4px}
+  .overlay p{font-size:12.5px;color:var(--sub);margin:0 0 14px;line-height:1.6}
+  .overlay .ov-btns{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+  .btn{border:0;border-radius:12px;padding:11px 16px;font-size:13px;font-weight:800;cursor:pointer;letter-spacing:-.02em;background:var(--blue);color:#fff}
+  .btn:hover{background:var(--blue2)}
+  .btn.ghost{background:#fff;color:var(--ink2);border:1px solid var(--line)}
+
+  .pad{margin:14px auto 0;max-width:460px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;justify-items:center}
+  .pad button{border:1px solid var(--line);background:#fafbfc;border-radius:12px;width:100%;max-width:110px;padding:12px 6px;font-size:18px;font-weight:900;color:var(--ink2);cursor:pointer;line-height:1}
+  .pad button:active{background:var(--weak);border-color:#bcd7fd;color:var(--blue2)}
+  .pad .up{grid-column:2}
+  .pad .left{grid-column:1;grid-row:2}
+  .pad .down{grid-column:2;grid-row:2}
+  .pad .right{grid-column:3;grid-row:2}
+  .actions{display:flex;gap:8px;max-width:460px;margin:10px auto 0}
+  .actions button{flex:1;border:1px solid var(--line);background:#fff;border-radius:12px;padding:11px 8px;font-size:12.5px;font-weight:800;color:var(--ink2);cursor:pointer;letter-spacing:-.02em}
+  .actions button:hover{border-color:#bcd7fd;background:#f7fbff;color:var(--blue2)}
+  .actions button:disabled{opacity:.45;cursor:default}
+  .actions button.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+  .actions button.primary:hover{background:var(--blue2);color:#fff}
+  .tip{margin:10px 0 0;font-size:11px;color:var(--sub2);text-align:center;line-height:1.6}
+
+  .info{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 18px;margin:14px 0;box-shadow:var(--shadow)}
+  .info h2{font-size:15px;font-weight:900;letter-spacing:-.025em;margin:0 0 8px}
+  .info p{font-size:12px;color:var(--sub);line-height:1.75;margin:0 0 8px}
+  .info .tbl{width:100%;border-collapse:collapse;font-size:12px}
+  .info .tbl th,.info .tbl td{padding:8px 6px;text-align:left;border-bottom:1px solid var(--line2);color:var(--ink2)}
+  .info .tbl th{font-size:11px;color:var(--sub2);font-weight:800;background:#fafbfc}
+  details.faq{border:1px solid var(--line);border-radius:12px;background:#fafbfc;margin-bottom:7px;overflow:hidden}
+  details.faq summary{cursor:pointer;padding:12px 34px 12px 13px;font-size:12.5px;font-weight:800;letter-spacing:-.01em;list-style:none;position:relative}
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";position:absolute;right:14px;top:11px;font-size:16px;font-weight:700;color:var(--sub2)}
+  details.faq[open] summary::after{content:"−"}
+  details.faq .ans{padding:0 13px 13px;font-size:11.5px;color:var(--sub);line-height:1.75}
+  details.faq .ans b{color:var(--ink2)}
+  .linkcards{display:grid;grid-template-columns:1fr;gap:8px}
+  .linkcards a{display:block;text-decoration:none;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:#fafbfc}
+  .linkcards a:hover{border-color:#bcd7fd;background:#f5f9ff}
+  .linkcards b{display:block;font-size:12.5px;font-weight:800;color:var(--ink)}
+  .linkcards small{display:block;font-size:11px;color:var(--sub2);line-height:1.5;margin-top:2px}
+  footer{text-align:center;font-size:11.5px;color:var(--sub2);padding:10px 18px 40px}
+  footer a{text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+
+  @media (max-width:420px){
+    h1{font-size:24px}
+    .scorebar{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (min-width:880px){
+    h1{font-size:35px}
+    .hero{padding:48px 18px 38px}
+    .game-wrap{grid-template-columns:minmax(0,520px) minmax(0,1fr);gap:16px}
+    .board-card{padding:20px 18px 18px}
+    .card{padding:22px 20px}
+    .linkcards{grid-template-columns:1fr 1fr}
+    .pad button{font-size:20px;padding:14px 6px}
+  }
+</style>
+</head>
+<body>
+
+<header class="cmtop">
+  <div class="cmtop-in">
+    <a class="cmtop-brand" href="https://chickenmuya.github.io/"><i></i>무료 계산기 모음 <span>미니게임</span></a>
+    <nav class="cmtop-nav" aria-label="무료 도구 바로가기">
+      <a href="https://chickenmuya.github.io/">전체 도구</a>
+      <a href="https://chickenmuya.github.io/car-tax-cost-calculator/">자동차 취득세 계산</a>
+      <a href="https://chickenmuya.github.io/salary-severance-calculator/">실수령액</a>
+      <a href="https://chickenmuya.github.io/card-tax-deduction-calculator/">카드 소득공제</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <span class="badge"><i></i>무료 미니게임 · 두뇌 퍼즐</span>
+    <h1>고양이 간식 <em>2048</em></h1>
+    <p class="lede">같은 고양이 간식 타일 두 개를 밀어 합치고, 점점 큰 간식으로 키워 <b>2048</b>까지 만드는 퍼즐 게임입니다. 3×3 빠른 판부터 5×5 도전 모드까지 세 가지 크기로 즐길 수 있고, <b>점수와 최고기록, 진행 중인 판</b>은 이 기기의 브라우저에만 저장됩니다. 설치·회원가입 없이 바로 시작하세요.</p>
+    <div class="hero-stats">
+      <span>3×3 · 4×4 · 5×5 세 가지 모드</span>
+      <span>최고기록 · 이어하기 자동 저장</span>
+      <span>스와이프 · 방향키 · 버튼 조작</span>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <div class="game-wrap">
+    <section class="board-card" aria-label="고양이 간식 2048 게임">
+      <div class="modes" role="tablist" aria-label="모드 선택">
+        <button type="button" role="tab" data-mode="3" aria-selected="false"><b>3×3 빠른 판</b><small>목표 512</small></button>
+        <button type="button" role="tab" data-mode="4" aria-selected="true"><b>4×4 클래식</b><small>목표 2048</small></button>
+        <button type="button" role="tab" data-mode="5" aria-selected="false"><b>5×5 도전</b><small>목표 4096</small></button>
+      </div>
+
+      <div class="scorebar">
+        <div class="sb"><span>점수</span><b id="sc-score">0</b></div>
+        <div class="sb best"><span>최고점</span><b id="sc-best">0</b></div>
+        <div class="sb"><span>최대 간식</span><b id="sc-max">2</b></div>
+        <div class="sb"><span>이동</span><b id="sc-moves">0</b></div>
+      </div>
+
+      <div class="board-outer">
+        <div id="board" class="board" tabindex="0" role="application" aria-label="게임판. 방향키나 스와이프로 타일을 움직입니다."></div>
+        <div id="overlay" class="overlay" hidden>
+          <div class="ov-em" id="ov-em">🎉</div>
+          <h3 id="ov-title">2048 달성!</h3>
+          <p id="ov-desc"></p>
+          <div class="ov-btns">
+            <button type="button" class="btn" id="ov-primary">새 게임</button>
+            <button type="button" class="btn ghost" id="ov-keep" hidden>계속하기</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pad" aria-label="방향 버튼">
+        <button type="button" class="up" data-dir="up" aria-label="위로">↑</button>
+        <button type="button" class="left" data-dir="left" aria-label="왼쪽">←</button>
+        <button type="button" class="down" data-dir="down" aria-label="아래로">↓</button>
+        <button type="button" class="right" data-dir="right" aria-label="오른쪽">→</button>
+      </div>
+      <div class="actions">
+        <button type="button" id="btn-undo">↩ 되돌리기 (1회)</button>
+        <button type="button" id="btn-new" class="primary">새 게임</button>
+      </div>
+      <p class="tip">휴대폰은 게임판을 손가락으로 밀어서, PC는 방향키·WASD 또는 위 버튼으로 움직입니다. 한 번 움직일 때마다 새 간식이 하나 생깁니다.</p>
+    </section>
+
+    <aside>
+      <section class="card" style="margin-bottom:14px">
+        <h2>게임 방법</h2>
+        <p>같은 숫자의 간식 두 개가 만나면 하나로 합쳐지고, 합친 숫자만큼 점수가 오릅니다.</p>
+        <ul>
+          <li><b>2 🐾 → 4 🐟 → 8 🍗 → 16 🥛</b> … 커질수록 점수가 큽니다.</li>
+          <li>3×3은 <b>512</b>, 4×4는 <b>2048</b>, 5×5는 <b>4096</b> 타일이 목표입니다.</li>
+          <li>판이 꽉 차고 더 합칠 수 없으면 게임이 끝납니다.</li>
+          <li>되돌리기는 한 번 움직일 때마다 <b>1회</b>만 쓸 수 있습니다.</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>간식 타일 점수표</h2>
+        <table class="tbl" style="width:100%;border-collapse:collapse;font-size:12px">
+          <thead><tr><th style="text-align:left;color:var(--sub2);padding:6px 4px">타일</th><th style="text-align:left;color:var(--sub2);padding:6px 4px">간식</th><th style="text-align:left;color:var(--sub2);padding:6px 4px">합칠 때 점수</th></tr></thead>
+          <tbody>
+            <tr><td style="padding:6px 4px;border-bottom:1px solid var(--line2)">2</td><td style="padding:6px 4px;border-bottom:1px solid var(--line2)">🐾 발바닥</td><td style="padding:6px 4px;border-bottom:1px solid var(--line2)">4점</td></tr>
+            <tr><td style="padding:6px 4px;border-bottom:1px solid var(--line2)">4</td><td style="padding:6px 4px;border-bottom:1px solid var(--line2)">🐟 생선</td><td style="padding:6px 4px;border-bottom:1px solid var(--line2)">8점</td></tr>
+            <tr><td style="padding:6px 4px;border-bottom:1px solid var(--line2)">8</td><td style="padding:6px 4px;border-bottom:1px solid var(--line2)">🍗 닭다리</td><td style="padding:6px 4px;border-bottom:1px solid var(--line2)">16점</td></tr>
+            <tr><td style="padding:6px 4px;border-bottom:1px solid var(--line2)">64</td><td style="padding:6px 4px;border-bottom:1px solid var(--line2)">🐈 고양이</td><td style="padding:6px 4px;border-bottom:1px solid var(--line2)">128점</td></tr>
+            <tr><td style="padding:6px 4px;border-bottom:1px solid var(--line2)">512</td><td style="padding:6px 4px;border-bottom:1px solid var(--line2)">👑 왕관</td><td style="padding:6px 4px;border-bottom:1px solid var(--line2)">1,024점</td></tr>
+            <tr><td style="padding:6px 4px">2048</td><td style="padding:6px 4px">🌟 별사탕</td><td style="padding:6px 4px">4,096점</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </aside>
+  </div>
+
+  <section class="info" aria-labelledby="h-how">
+    <h2 id="h-how">2048을 잘하는 방법</h2>
+    <p><b>한쪽 모서리에 가장 큰 타일을 고정하세요.</b> 큰 타일을 구석에 두고 방향키 두 개만 주로 쓰면 판이 무너지지 않습니다. 줄을 바꿀 때는 새 타일이 생기니 지금 판에서 줄이 꽉 찬 쪽을 먼저 비우는 편이 좋습니다.</p>
+    <p><b>네 칸을 이어서 합치지 마세요.</b> 같은 숫자 두 개가 만나야 합쳐지기 때문에, 2·4·8처럼 다른 숫자가 끼면 줄이 막힙니다. 작은 타일부터 같은 숫자끼리 붙여 한 줄로 정리하면 4×4에서도 2048까지 만들 수 있습니다.</p>
+  </section>
+
+  <section class="info" aria-labelledby="h-faq">
+    <h2 id="h-faq">자주 묻는 질문 (FAQ)</h2>
+    <details class="faq">
+      <summary>고양이 간식 2048은 어떤 게임인가요?</summary>
+      <div class="ans">같은 숫자의 간식 타일 두 개를 합쳐 점점 큰 간식으로 키우는 <b>2048 퍼즐 게임</b>입니다. 4×4 클래식 모드는 2048 타일을 만들면 달성이고, 그 뒤에도 계속해서 더 높은 점수에 도전할 수 있습니다.</div>
+    </details>
+    <details class="faq">
+      <summary>설치나 회원가입이 필요한가요?</summary>
+      <div class="ans">아니요. 브라우저에서 주소만 열면 바로 플레이할 수 있습니다. 점수·최고기록·진행 중인 판은 기기의 브라우저 저장소(localStorage)에만 남고, 입력한 내용이 서버로 보내지지 않습니다. 브라우저 저장 공간을 지우면 기록도 지워집니다.</div>
+    </details>
+    <details class="faq">
+      <summary>조작 방법은 어떻게 되나요?</summary>
+      <div class="ans">휴대폰에서는 게임판을 손가락으로 밀어(스와이프) 움직이고, PC에서는 <b>방향키·WASD</b> 또는 화면 아래 방향 버튼으로 움직입니다. 버튼은 스마트폰 한 손 조작에 편하도록 크게 만들었습니다.</div>
+    </details>
+    <details class="faq">
+      <summary>목표 숫자를 넘으면 어떻게 되나요?</summary>
+      <div class="ans">목표 타일을 처음 만들면 축하 화면이 뜨고, <b>계속하기</b>를 누르면 같은 판에서 더 큰 타일과 높은 점수에 도전할 수 있습니다. 최고점과 최대 간식은 모드별로 따로 저장됩니다.</div>
+    </details>
+    <details class="faq">
+      <summary>중간에 창을 닫아도 이어서 할 수 있나요?</summary>
+      <div class="ans">네. 움직일 때마다 진행 중인 판을 자동으로 저장하므로, 다음에 같은 브라우저로 들어오면 그 모드의 판이 그대로 이어집니다. 새 게임을 누르면 판이 새로 시작됩니다.</div>
+    </details>
+  </section>
+
+  <section class="info" aria-labelledby="h-links">
+    <h2 id="h-links">같이 쓰면 편한 도구</h2>
+    <div class="linkcards">
+      <a href="https://chickenmuya.github.io/"><b>무료 계산기 모음 — 전체 도구 11종</b><small>급여·근무표·세금·전월세·자동차·건강보험 등 생활 계산기를 한곳에서</small></a>
+      <a href="https://chickenmuya.github.io/car-tax-cost-calculator/"><b>11호 · 자동차 취득세·할부·유류비 계산기</b><small>취득세 7%·경차 4%·전기차 감면, 공채, 할부 이자, 월 유류비까지</small></a>
+      <a href="https://chickenmuya.github.io/salary-severance-calculator/"><b>6호 · 연봉 실수령액·퇴직금·실업급여 계산기</b><small>4대보험과 간이세액표로 세후 월급과 퇴직금, 구직급여까지</small></a>
+      <a href="https://chickenmuya.github.io/card-tax-deduction-calculator/"><b>10호 · 신용·체크카드 소득공제 계산기</b><small>총급여 25% 문턱과 공제율별 소득공제·예상 환급액</small></a>
+      <a href="https://chickenmuya.github.io/shift-pay-calculator/"><b>1호 · 주휴·연장·야간수당 계산기</b><small>시급만 넣으면 주휴·야간수당과 세후 월급까지 10초</small></a>
+      <a href="https://chickenmuya.github.io/jeonse-wolse-calculator/"><b>4호 · 전세·월세 전환율 계산기</b><small>법정 5.25% 상한과 전세대출 이자 비교</small></a>
+    </div>
+  </section>
+
+  <div style="display:flex;justify-content:space-between;gap:10px;font-size:10.5px;color:var(--sub2);padding:12px 2px 0">
+    <span>고양이 간식 2048 · 무료 미니게임</span><span>점수는 이 기기에만 저장됩니다</span>
+  </div>
+</main>
+
+<footer>© 2026 무료 계산기 모음 · <a href="https://chickenmuya.github.io/">전체 무료 도구 11종</a> · <a href="https://chickenmuya.github.io/about.html">사이트 소개</a> · <a href="https://chickenmuya.github.io/privacy.html">개인정보처리방침</a></footer>
+
+<noscript><p style="padding:20px;text-align:center">이 게임은 자바스크립트로 동작합니다. 브라우저에서 자바스크립트를 켜 주세요.</p></noscript>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ══════════ 모드 설정 ══════════ */
+  var MODES = {
+    "3": { size: 3, target: 512 },
+    "4": { size: 4, target: 2048 },
+    "5": { size: 5, target: 4096 }
+  };
+  var EMOJI = { 2: "🐾", 4: "🐟", 8: "🍗", 16: "🥛", 32: "🧶", 64: "🐈", 128: "🐱", 256: "🥫", 512: "👑", 1024: "🏆", 2048: "🌟", 4096: "💎" };
+  var KEY_BEST = "cat2048_best_v1", KEY_SAVE = "cat2048_save_v1", KEY_MODE = "cat2048_mode_v1";
+
+  function $(id) { return document.getElementById(id); }
+  function comma(n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+
+  /* ══════════ 저장소 (localStorage 안전 접근) ══════════ */
+  function load(key, fallback) {
+    try {
+      var raw = window.localStorage ? localStorage.getItem(key) : null;
+      return raw ? JSON.parse(raw) : fallback;
+    } catch (e) { return fallback; }
+  }
+  function save(key, val) {
+    try { if (window.localStorage) localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+  }
+
+  var best = load(KEY_BEST, {});
+  var saves = load(KEY_SAVE, {});
+  var mode = String(load(KEY_MODE, "4"));
+  if (!MODES[mode]) mode = "4";
+
+  var S = null;        /* 현재 상태 */
+  var undoSnap = null; /* 되돌리기 1회 */
+  var newIdx = -1, mergedIdxs = [];
+  var tilePx = 70;
+
+  function getBest(m) {
+    var b = best[m];
+    if (!b || typeof b !== "object") b = { score: 0, tile: 0, games: 0 };
+    if (!b.games) b.games = 0;
+    return b;
+  }
+
+  /* ══════════ 게임 로직 ══════════ */
+  function emptyGrid(n) { var g = []; for (var i = 0; i < n * n; i++) g.push(0); return g; }
+
+  function newGame(m) {
+    var cfg = MODES[m];
+    S = { mode: m, n: cfg.size, grid: emptyGrid(cfg.size), score: 0, moves: 0, won: false, over: false };
+    undoSnap = null;
+    addRandom();
+    addRandom();
+    persist();
+    render();
+    if (window.cmTrack) window.cmTrack("game_start", {mode: cfg.size});
+  }
+
+  function addRandom() {
+    var empties = [];
+    for (var i = 0; i < S.grid.length; i++) if (S.grid[i] === 0) empties.push(i);
+    if (!empties.length) return -1;
+    var idx = empties[Math.floor(Math.random() * empties.length)];
+    S.grid[idx] = Math.random() < 0.9 ? 2 : 4;
+    newIdx = idx;
+    return idx;
+  }
+
+  function positions(dir, n) {
+    var lines = [], r, c, line, i;
+    if (dir === "left") {
+      for (r = 0; r < n; r++) { line = []; for (c = 0; c < n; c++) line.push(r * n + c); lines.push(line); }
+    } else if (dir === "right") {
+      for (r = 0; r < n; r++) { line = []; for (c = n - 1; c >= 0; c--) line.push(r * n + c); lines.push(line); }
+    } else if (dir === "up") {
+      for (c = 0; c < n; c++) { line = []; for (r = 0; r < n; r++) line.push(r * n + c); lines.push(line); }
+    } else {
+      for (c = 0; c < n; c++) { line = []; for (r = n - 1; r >= 0; r--) line.push(r * n + c); lines.push(line); }
+    }
+    return lines;
+  }
+
+  function move(dir) {
+    if (!S || S.over) return;
+    var snapshot = { grid: S.grid.slice(), score: S.score, moves: S.moves, won: S.won };
+    var lines = positions(dir, S.n);
+    var next = S.grid.slice();
+    var gained = 0, changed = false;
+    mergedIdxs = [];
+    newIdx = -1;
+    for (var l = 0; l < lines.length; l++) {
+      var line = lines[l], vals = [], k;
+      for (k = 0; k < line.length; k++) if (S.grid[line[k]] !== 0) vals.push(S.grid[line[k]]);
+      var out = [], mergedPos = [];
+      for (k = 0; k < vals.length; k++) {
+        if (k + 1 < vals.length && vals[k] === vals[k + 1]) {
+          out.push(vals[k] * 2); gained += vals[k] * 2; mergedPos.push(out.length - 1); k++;
+        } else out.push(vals[k]);
+      }
+      while (out.length < line.length) out.push(0);
+      for (k = 0; k < line.length; k++) {
+        next[line[k]] = out[k];
+        if (out[k] !== S.grid[line[k]]) changed = true;
+      }
+      for (k = 0; k < mergedPos.length; k++) mergedIdxs.push(line[mergedPos[k]]);
+    }
+    if (!changed) return;
+
+    undoSnap = snapshot;
+    S.grid = next;
+    S.score += gained;
+    S.moves += 1;
+    addRandom();
+
+    var mx = maxTile();
+    var b = getBest(S.mode);
+    if (S.score > b.score) { b.score = S.score; }
+    if (mx > b.tile) { b.tile = mx; }
+    best[S.mode] = b;
+
+    if (!S.won && mx >= MODES[S.mode].target) {
+      S.won = true;
+      S.over = false;
+      persist();
+      render();
+      showOverlay(true);
+      if (window.cmTrack) window.cmTrack("game_win", {mode: S.n, score: S.score});
+      return;
+    }
+    if (!canMove()) {
+      S.over = true;
+      b.games = (b.games || 0) + 1;
+      best[S.mode] = b;
+      persist();
+      render();
+      showOverlay(false);
+      if (window.cmTrack) window.cmTrack("game_over", {mode: S.n, score: S.score, max_tile: mx, moves: S.moves});
+      return;
+    }
+    persist();
+    render();
+  }
+
+  function maxTile() {
+    var m = 0;
+    for (var i = 0; i < S.grid.length; i++) if (S.grid[i] > m) m = S.grid[i];
+    return m;
+  }
+
+  function canMove() {
+    var n = S.n, r, c;
+    for (r = 0; r < n; r++) for (c = 0; c < n; c++) {
+      var v = S.grid[r * n + c];
+      if (v === 0) return true;
+      if (c + 1 < n && S.grid[r * n + c + 1] === v) return true;
+      if (r + 1 < n && S.grid[(r + 1) * n + c] === v) return true;
+    }
+    return false;
+  }
+
+  function persist() {
+    saves[S.mode] = S;
+    save(KEY_SAVE, saves);
+    save(KEY_BEST, best);
+    save(KEY_MODE, S.mode);
+  }
+
+  /* ══════════ 렌더링 ══════════ */
+  function measure() {
+    var bd = $("board");
+    var w = bd.clientWidth || 340;
+    var n = S ? S.n : 4;
+    tilePx = Math.max(30, Math.floor((w - 16 - 8 * (n - 1)) / n));
+    bd.style.setProperty("--tpx", tilePx + "px");
+  }
+
+  function render() {
+    var bd = $("board");
+    bd.style.setProperty("--n", String(S.n));
+    measure();
+    var html = "";
+    for (var i = 0; i < S.grid.length; i++) {
+      var v = S.grid[i];
+      html += '<div class="cell">';
+      if (v > 0) {
+        var cls = "tile t" + v;
+        if (i === newIdx) cls += " new";
+        if (mergedIdxs.indexOf(i) !== -1) cls += " merged";
+        html += '<div class="' + cls + '"><span class="em">' + (EMOJI[v] || "🐾") + '</span><span class="num">' + v + "</span></div>";
+      }
+      html += "</div>";
+    }
+    bd.innerHTML = html;
+
+    var b = getBest(S.mode);
+    var curBest = Math.max(b.score || 0, S.score);
+    $("sc-score").textContent = comma(S.score);
+    $("sc-best").textContent = comma(curBest);
+    $("sc-max").textContent = maxTile();
+    $("sc-moves").textContent = comma(S.moves);
+    $("btn-undo").disabled = !undoSnap || S.over;
+
+    var mbtn = document.querySelectorAll(".modes button");
+    for (var k = 0; k < mbtn.length; k++) {
+      mbtn[k].setAttribute("aria-selected", mbtn[k].getAttribute("data-mode") === S.mode ? "true" : "false");
+    }
+    if (!S.over && !(S.won && !$("overlay").hidden)) $("overlay").hidden = true;
+  }
+
+  function showOverlay(isWin) {
+    var ov = $("overlay");
+    if (isWin) {
+      $("ov-em").textContent = "🎉";
+      $("ov-title").textContent = "목표 달성! " + maxTile() + " 간식!";
+      $("ov-desc").innerHTML = "점수 <b>" + comma(S.score) + "</b>점 · " + S.moves + "번 움직였습니다.<br />계속해서 더 큰 간식에 도전하거나 새 게임을 시작하세요.";
+      $("ov-primary").textContent = "새 게임";
+      $("ov-keep").hidden = false;
+    } else {
+      $("ov-em").textContent = "😿";
+      $("ov-title").textContent = "게임 끝!";
+      $("ov-desc").innerHTML = "점수 <b>" + comma(S.score) + "</b>점 · 최대 간식 <b>" + maxTile() + "</b> · " + S.moves + "번 이동<br />최고점 " + comma(getBest(S.mode).score) + "점";
+      $("ov-primary").textContent = "다시 하기";
+      $("ov-keep").hidden = true;
+    }
+    ov.hidden = false;
+    $("btn-undo").disabled = true;
+  }
+
+  /* ══════════ 되돌리기 ══════════ */
+  function undo() {
+    if (!undoSnap || !S || S.over) return;
+    S.grid = undoSnap.grid.slice();
+    S.score = undoSnap.score;
+    S.moves = undoSnap.moves;
+    S.won = undoSnap.won;
+    undoSnap = null;
+    newIdx = -1; mergedIdxs = [];
+    persist();
+    $("overlay").hidden = true;
+    render();
+    if (window.cmTrack) window.cmTrack("undo_use", {mode: S.n});
+  }
+
+  /* ══════════ 모드 전환 ══════════ */
+  function setMode(m) {
+    if (!MODES[m]) return;
+    if (m === mode && S) return;
+    if (S) persist();
+    mode = m;
+    save(KEY_MODE, mode);
+    resumeOrNew();
+    if (window.cmTrack) window.cmTrack("mode_switch", {mode: MODES[m].size});
+  }
+
+  function resumeOrNew() {
+    var sv = saves[mode];
+    var cfg = MODES[mode];
+    if (sv && sv.grid && sv.grid.length === cfg.size * cfg.size && !sv.over) {
+      S = { mode: mode, n: cfg.size, grid: sv.grid.slice(), score: sv.score || 0, moves: sv.moves || 0, won: !!sv.won, over: false };
+      undoSnap = null;
+    } else {
+      newGame(mode);
+      return;
+    }
+    newIdx = -1; mergedIdxs = [];
+    $("overlay").hidden = true;
+    render();
+  }
+
+  /* ══════════ 입력: 키보드 ══════════ */
+  var KEYMAP = { ArrowUp: "up", ArrowDown: "down", ArrowLeft: "left", ArrowRight: "right", w: "up", a: "left", s: "down", d: "right", W: "up", A: "left", S: "down", D: "right" };
+  document.addEventListener("keydown", function (ev) {
+    var dir = KEYMAP[ev.key];
+    if (!dir) return;
+    var tag = ev.target && ev.target.tagName ? ev.target.tagName : "";
+    if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+    ev.preventDefault();
+    move(dir);
+  });
+
+  /* ══════════ 입력: 터치 스와이프 ══════════ */
+  var tStartX = 0, tStartY = 0, tracking = false;
+  var bd = $("board");
+  bd.addEventListener("touchstart", function (ev) {
+    if (!ev.touches || !ev.touches.length) return;
+    tStartX = ev.touches[0].clientX; tStartY = ev.touches[0].clientY; tracking = true;
+  }, { passive: true });
+  bd.addEventListener("touchmove", function (ev) {
+    if (tracking && ev.cancelable) ev.preventDefault();
+  }, { passive: false });
+  bd.addEventListener("touchend", function (ev) {
+    if (!tracking) return;
+    tracking = false;
+    var t = ev.changedTouches && ev.changedTouches[0];
+    if (!t) return;
+    swipe(t.clientX - tStartX, t.clientY - tStartY);
+  }, { passive: true });
+
+  /* 마우스로도 끌어서 움직일 수 있게(데스크톱) */
+  var mDown = false, mX = 0, mY = 0;
+  bd.addEventListener("mousedown", function (ev) { mDown = true; mX = ev.clientX; mY = ev.clientY; });
+  window.addEventListener("mouseup", function (ev) {
+    if (!mDown) return;
+    mDown = false;
+    swipe(ev.clientX - mX, ev.clientY - mY);
+  });
+
+  function swipe(dx, dy) {
+    var ax = Math.abs(dx), ay = Math.abs(dy);
+    if (Math.max(ax, ay) < 24) return;
+    if (ax > ay) move(dx > 0 ? "right" : "left");
+    else move(dy > 0 ? "down" : "up");
+  }
+
+  /* ══════════ 버튼 ══════════ */
+  var dirBtns = document.querySelectorAll(".pad button[data-dir]");
+  for (var i = 0; i < dirBtns.length; i++) {
+    dirBtns[i].addEventListener("click", function () { move(this.getAttribute("data-dir")); });
+  }
+  var modeBtns = document.querySelectorAll(".modes button[data-mode]");
+  for (var j = 0; j < modeBtns.length; j++) {
+    modeBtns[j].addEventListener("click", function () { setMode(this.getAttribute("data-mode")); });
+  }
+  $("btn-undo").addEventListener("click", undo);
+  $("btn-new").addEventListener("click", function () {
+    $("overlay").hidden = true;
+    var oldBest = getBest(mode).score;
+    S.over = false;
+    newGame(mode);
+    if (oldBest && S.score === 0) $("sc-best").textContent = comma(getBest(mode).score);
+  });
+  $("ov-primary").addEventListener("click", function () {
+    $("overlay").hidden = true;
+    newGame(mode);
+  });
+  $("ov-keep").addEventListener("click", function () {
+    $("overlay").hidden = true;
+  });
+
+  window.addEventListener("resize", function () { if (S) { measure(); } });
+
+  /* ══════════ 시작 ══════════ */
+  resumeOrNew();
+})();
+</script>
+
+</body>
+</html>

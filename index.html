@@ -18,7 +18,7 @@
     try { if (typeof gtag === 'function') gtag('event', name, params || {}); } catch (e) {}
   }
   window.cmTrack = track;
-  var TOOLS = ['shift-pay-calculator','shift-calendar-generator','rent-tax-refund-calculator','jeonse-wolse-calculator','qr-card-generator','salary-severance-calculator','youth-housing-checker','freelancer-tax-refund-calculator','health-insurance-checker'];
+  var TOOLS = ['shift-pay-calculator','shift-calendar-generator','rent-tax-refund-calculator','jeonse-wolse-calculator','qr-card-generator','salary-severance-calculator','youth-housing-checker','freelancer-tax-refund-calculator','health-insurance-checker','card-tax-deduction-calculator','car-tax-cost-calculator','cat-snack-2048'];
   document.addEventListener('click', function(ev){
     var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
     if (!a) return;
@@ -32,8 +32,8 @@
   }, true);
 })();
 </script>
-<title>무료 직장·생활 계산기 모음 10종 · 급여·근무표·카드 소득공제·전월세·청년주거·건강보험</title>
-<meta name="description" content="주휴·연장·야간수당 계산기, 교대근무 캘린더, 월세·연말정산 환급 계산기, 전세·월세 전환율 계산기, QR·와이파이 카드 생성기, 연봉 실수령액·퇴직금·실업급여 계산기, 청년월세지원·버팀목 전세대출 자가진단, 3.3% 프리랜서 세금 환급 계산기, 건강보험 피부양자·퇴사 후 임의계속가입 계산기, 신용·체크카드 연말정산 소득공제·예상 환급액 계산기까지. 회원가입·설치 없이 브라우저에서 바로 쓰는 무료 도구 10종." />
+<title>무료 직장·생활 계산기 모음 11종 · 급여·근무표·카드 소득공제·자동차 취득세·전월세·청년주거·건강보험</title>
+<meta name="description" content="주휴·연장·야간수당 계산기, 교대근무 캘린더, 월세·연말정산 환급 계산기, 전세·월세 전환율 계산기, QR·와이파이 카드 생성기, 연봉 실수령액·퇴직금·실업급여 계산기, 청년월세지원·버팀목 전세대출 자가진단, 3.3% 프리랜서 세금 환급 계산기, 건강보험 피부양자·퇴사 후 임의계속가입 계산기, 신용·체크카드 연말정산 소득공제 계산기, 자동차 취득세·할부 이자·유류비 통합 계산기까지. 회원가입·설치 없이 브라우저에서 바로 쓰는 무료 도구 11종과 고양이 간식 2048 미니게임." />
 <meta name="author" content="무료 계산기 모음" />
 <meta name="theme-color" content="#3182f6" />
 <link rel="canonical" href="https://chickenmuya.github.io/" />
@@ -41,11 +41,11 @@
 <meta property="og:url" content="https://chickenmuya.github.io/" />
 <meta property="og:site_name" content="무료 계산기 모음" />
 <meta property="og:locale" content="ko_KR" />
-<meta property="og:title" content="무료 계산기 모음 · 계산기·생성기 10종" />
-<meta property="og:description" content="급여·근무표·카드 소득공제·전월세·QR·연봉 실수령액·청년 주거지원·프리랜서 3.3% 환급·건강보험. 회원가입과 설치 없이 브라우저에서 바로 쓰는 무료 도구 모음." />
+<meta property="og:title" content="무료 계산기 모음 · 계산기·생성기 11종 + 미니게임" />
+<meta property="og:description" content="급여·근무표·카드 소득공제·자동차 취득세·전월세·QR·연봉 실수령액·청년 주거지원·프리랜서 3.3% 환급·건강보험. 회원가입과 설치 없이 브라우저에서 바로 쓰는 무료 도구 모음." />
 <meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="무료 계산기 모음 · 계산기·생성기 10종" />
-<meta name="twitter:description" content="급여·근무표·세금·전월세·QR·연봉 실수령액·프리랜서 3.3% 환급. 회원가입과 설치 없이 브라우저에서 바로 쓰는 무료 도구 모음." />
+<meta name="twitter:title" content="무료 계산기 모음 · 계산기·생성기 11종 + 미니게임" />
+<meta name="twitter:description" content="급여·근무표·세금·전월세·QR·연봉 실수령액·프리랜서 3.3% 환급·자동차 취득세. 회원가입과 설치 없이 브라우저에서 바로 쓰는 무료 도구 모음." />
 <!-- 소유확인 메타태그 (네이버 서치어드바이저 / 구글 서치콘솔) -->
 <meta name="naver-site-verification" content="75287276ebf66b00e48cf706e7d29b61a7287a81" />
 <style>
@@ -123,7 +123,7 @@
   }
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"CollectionPage","name":"무료 계산기 모음","inLanguage":"ko","url":"https://chickenmuya.github.io/","description":"급여·근무표·전월세·QR·연봉 실수령액·청년 주거지원·프리랜서 3.3% 세금 환급·건강보험 피부양자·카드 소득공제를 다루는 무료 계산기·생성기 10종 모음","isPartOf":{"@type":"WebSite","name":"무료 계산기 모음","url":"https://chickenmuya.github.io/"},"mainEntity":{"@type":"ItemList","itemListElement":[
+{"@context":"https://schema.org","@type":"CollectionPage","name":"무료 계산기 모음","inLanguage":"ko","url":"https://chickenmuya.github.io/","description":"급여·근무표·전월세·QR·연봉 실수령액·청년 주거지원·프리랜서 3.3% 세금 환급·건강보험 피부양자·카드 소득공제·자동차 취득세를 다루는 무료 계산기·생성기 11종과 고양이 간식 2048 미니게임","isPartOf":{"@type":"WebSite","name":"무료 계산기 모음","url":"https://chickenmuya.github.io/"},"mainEntity":{"@type":"ItemList","itemListElement":[
 {"@type":"ListItem","position":1,"name":"교대·알바 주휴·연장·야간수당 계산기","url":"https://chickenmuya.github.io/shift-pay-calculator/"},
 {"@type":"ListItem","position":2,"name":"교대근무 패턴 캘린더 생성기","url":"https://chickenmuya.github.io/shift-calendar-generator/"},
 {"@type":"ListItem","position":3,"name":"월세·연말정산 환급 계산기","url":"https://chickenmuya.github.io/rent-tax-refund-calculator/"},
@@ -133,7 +133,9 @@
 {"@type":"ListItem","position":7,"name":"청년월세지원·버팀목 전세대출 자가진단기","url":"https://chickenmuya.github.io/youth-housing-checker/"},
 {"@type":"ListItem","position":8,"name":"3.3% 프리랜서 세금 환급 계산기","url":"https://chickenmuya.github.io/freelancer-tax-refund-calculator/"},
 {"@type":"ListItem","position":9,"name":"건강보험 피부양자·퇴사 후 임의계속가입 계산기","url":"https://chickenmuya.github.io/health-insurance-checker/"},
-{"@type":"ListItem","position":10,"name":"신용·체크카드 연말정산 소득공제 계산기","url":"https://chickenmuya.github.io/card-tax-deduction-calculator/"}]}}
+{"@type":"ListItem","position":10,"name":"신용·체크카드 연말정산 소득공제 계산기","url":"https://chickenmuya.github.io/card-tax-deduction-calculator/"},
+{"@type":"ListItem","position":11,"name":"자동차 취득세·등록비·할부 이자·유류비 통합 계산기","url":"https://chickenmuya.github.io/car-tax-cost-calculator/"},
+{"@type":"ListItem","position":12,"name":"고양이 간식 2048 퍼즐 게임","url":"https://chickenmuya.github.io/cat-snack-2048/"}]}}
 </script>
 <style id="cm-hub-categories">
   /* 허브 2개 카테고리 개편 레이어 (2026-12-15) — 위 기본 스타일을 덮어쓴다. */
@@ -170,36 +172,41 @@
     .cat .tools-5{grid-template-columns:repeat(3,minmax(0,1fr))}
     .cat .tools-2{grid-template-columns:repeat(2,minmax(0,1fr))}
     .cat .tools-6{grid-template-columns:repeat(3,minmax(0,1fr))}
-  }</style>
+    .cat .tools-1{grid-template-columns:minmax(0,1fr)}
+  }
+  .cat-game .tool{background:linear-gradient(135deg,#fff7e6 0%,#ffffff 55%)}</style>
 </head>
 <body>
 
 <header class="cmtop">
   <div class="cmtop-in">
-    <a class="cmtop-brand" href="https://chickenmuya.github.io/"><i></i>무료 계산기 모음 <span>직장·생활 10종</span></a>
+    <a class="cmtop-brand" href="https://chickenmuya.github.io/"><i></i>무료 계산기 모음 <span>직장·생활 11종 + 미니게임</span></a>
     <nav class="cmtop-nav" aria-label="무료 도구 바로가기">
       <a href="https://chickenmuya.github.io/shift-pay-calculator/">수당 계산</a>
       <a href="https://chickenmuya.github.io/shift-calendar-generator/">교대근무표</a>
       <a href="https://chickenmuya.github.io/rent-tax-refund-calculator/">연말정산</a>
       <a href="https://chickenmuya.github.io/card-tax-deduction-calculator/">카드 공제</a>
+      <a href="https://chickenmuya.github.io/car-tax-cost-calculator/">자동차 취득세</a>
       <a href="https://chickenmuya.github.io/freelancer-tax-refund-calculator/">프리랜서 세금</a>
       <a href="https://chickenmuya.github.io/jeonse-wolse-calculator/">전월세</a>
       <a href="https://chickenmuya.github.io/qr-card-generator/">QR 카드</a>
       <a href="https://chickenmuya.github.io/salary-severance-calculator/">실수령액</a>
       <a href="https://chickenmuya.github.io/youth-housing-checker/">청년주거</a>
       <a href="https://chickenmuya.github.io/health-insurance-checker/">건강보험</a>
+      <a href="https://chickenmuya.github.io/cat-snack-2048/">🎮 미니게임</a>
     </nav>
   </div>
 </header>
 
 <section class="hero">
   <div class="hero-inner">
-    <span class="badge"><i></i>무료 계산기 모음 · 직장·생활 10종</span>
+    <span class="badge"><i></i>무료 계산기 모음 · 직장·생활 11종 + 미니게임</span>
     <h1>직장과 집, 두 갈래 계산을<br /><em>브라우저에서 바로</em>.</h1>
-    <p class="lede">교대 근무자의 급여·수당과 근무표, 월세·연말정산 환급, 전세·월세 전환율, 매장 손님용 QR 카드, 연봉 실수령액·퇴직금·실업급여, 청년월세지원·버팀목 전세대출 자가진단, 3.3% 프리랜서 세금 환급, 건강보험 피부양자·퇴사 후 임의계속가입 보험료 비교, 신용·체크카드 연말정산 소득공제와 예상 환급액까지. 회원가입과 설치 없이 쓰는 무료 도구 10종입니다. 입력한 값은 서버로 보내지 않습니다.</p>
+    <p class="lede">교대 근무자의 급여·수당과 근무표, 월세·연말정산 환급, 전세·월세 전환율, 매장 손님용 QR 카드, 연봉 실수령액·퇴직금·실업급여, 청년월세지원·버팀목 전세대출 자가진단, 3.3% 프리랜서 세금 환급, 건강보험 피부양자·퇴사 후 임의계속가입 보험료 비교, 신용·체크카드 연말정산 소득공제, 자동차 취득세·공채·할부 이자·유류비까지. 회원가입과 설치 없이 쓰는 무료 도구 11종과 잠깐 쉬어 가는 고양이 간식 2048 미니게임이 있습니다. 입력한 값은 서버로 보내지 않습니다.</p>
     <div class="hero-stats">
       <a href="#cat-work">💼 직장 · 교대근무 · 연말정산 6종</a>
-      <a href="#cat-living">🏠 주거 · 생활 유틸리티 4종</a>
+      <a href="#cat-living">🏠 주거 · 생활 유틸리티 5종</a>
+      <a href="#cat-game">🎮 미니게임 · 고양이 간식 2048</a>
     </div>
     <p class="hero-note">2026년 최저시급 10,320원 · 2026년 기준중위소득 반영 · 광고·회원가입 없이 무료</p>
   </div>
@@ -297,12 +304,12 @@
       <span class="cat-icon" aria-hidden="true">🏠</span>
       <div class="cat-text">
         <h2 id="h-cat-living">주거 · 생활 유틸리티</h2>
-        <p>전월세 전환율, 청년 주거지원, 건강보험 피부양자, 매장·생활용 QR 카드 — 집과 생활에서 바로 쓰는 도구</p>
+        <p>전월세 전환율, 청년 주거지원, 건강보험 피부양자, 매장·생활용 QR 카드, 자동차 취득세·유류비 — 집과 생활에서 바로 쓰는 도구</p>
       </div>
-      <span class="cat-count">4종</span>
+      <span class="cat-count">5종</span>
     </div>
 
-    <div class="tools tools-4">
+    <div class="tools tools-5">
       <a class="tool" href="https://chickenmuya.github.io/jeonse-wolse-calculator/">
         <span class="tool-top"><span class="no">전월세</span><span class="idx">04</span></span>
         <h3>전세·월세 전환율 계산기</h3>
@@ -350,6 +357,43 @@
         </ul>
         <span class="go">보험료 비교하기 →</span>
       </a>
+
+      <a class="tool" href="https://chickenmuya.github.io/car-tax-cost-calculator/">
+        <span class="tool-top"><span class="no">자동차 취득세</span><span class="idx">11</span></span>
+        <h3>자동차 취득세·등록비·할부 이자·유류비 계산기</h3>
+        <p>차를 사고 굴리는 돈을 한 번에 — 취득세와 감면, 공채 매입·할인, 할부 이자, 월 유류비·연간 유지비까지 2026년 기준으로 계산합니다.</p>
+        <ul>
+          <li>비영업용 승용 7%·경차 4%·전기차 140만 원 감면</li>
+          <li>서울·경기·부산 등 지역별 공채 매입률과 할인 손실</li>
+          <li>원리금균등 할부 이자, 자동차세·유류비·유지비</li>
+        </ul>
+        <span class="go">비용 계산하기 →</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="cat cat-game" id="cat-game" aria-labelledby="h-cat-game">
+    <div class="cat-head">
+      <span class="cat-icon" aria-hidden="true">🎮</span>
+      <div class="cat-text">
+        <h2 id="h-cat-game">잠깐 쉬어가기 · 미니게임</h2>
+        <p>계산기 사이에 두뇌 운동 — 고양이 간식을 합쳐 2048까지 키우는 무료 퍼즐</p>
+      </div>
+      <span class="cat-count">1종</span>
+    </div>
+
+    <div class="tools tools-1">
+      <a class="tool" href="https://chickenmuya.github.io/cat-snack-2048/">
+        <span class="tool-top"><span class="no">미니게임</span><span class="idx">G01</span></span>
+        <h3>고양이 간식 2048 — 무료 두뇌 퍼즐</h3>
+        <p>같은 고양이 간식 타일 두 개를 합쳐 2048까지 키우는 웹게임입니다. 3×3 빠른 판(목표 512), 4×4 클래식(2048), 5×5 도전(4096) 세 가지 모드로 즐기고, 점수·최고기록·진행 중인 판은 이 기기의 브라우저에만 저장됩니다.</p>
+        <ul>
+          <li>3×3 · 4×4 · 5×5 세 가지 모드 + 모드별 최고기록</li>
+          <li>스와이프 · 방향키 · 방향 버튼 조작, 되돌리기 1회</li>
+          <li>이어하기 자동 저장 — 설치·회원가입 없이 바로 플레이</li>
+        </ul>
+        <span class="go">게임 시작하기 →</span>
+      </a>
     </div>
   </section>
 
@@ -364,10 +408,10 @@
     </ul>
   </section>
 
-  <div class="sign"><span>생활 계산기 10종</span><span>설치 없이 무료로 씁니다</span></div>
+  <div class="sign"><span>생활 계산기 11종 · 미니게임 1종</span><span>설치 없이 무료로 씁니다</span></div>
 </main>
 
-<footer>© 2026 무료 계산기 모음 · 이 사이트의 무료 도구 10종은 회원가입 없이 사용할 수 있습니다.<br /><a href="https://chickenmuya.github.io/about.html" style="color:inherit;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px">사이트 소개</a> · <a href="https://chickenmuya.github.io/privacy.html" style="color:inherit;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px">개인정보처리방침</a></footer>
+<footer>© 2026 무료 계산기 모음 · 이 사이트의 무료 도구 11종과 미니게임은 회원가입 없이 사용할 수 있습니다.<br /><a href="https://chickenmuya.github.io/about.html" style="color:inherit;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px">사이트 소개</a> · <a href="https://chickenmuya.github.io/privacy.html" style="color:inherit;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px">개인정보처리방침</a></footer>
 
 <noscript><p style="padding:20px;text-align:center">이 사이트의 도구는 자바스크립트로 계산합니다. 브라우저에서 자바스크립트를 켜 주세요.</p></noscript>
 
